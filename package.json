@@ -1,0 +1,27 @@
+{
+  "name": "made-app",
+  "version": "1.0.0",
+  "description": "Made-Store is a modular, server-rendered e-commerce app built for MadePetal Clinic &amp; Spa. It uses nexusjs modular starter and integrates Express, Express-Handlebars, Sequelize (Postgres), Multer + Cloudinary for image uploads, and Passport (local) for session-based auth with role-based middleware (admin, staff).",
+  "homepage": "https://github.com/Simon-FOS/made-app#readme",
+  "bugs": {
+    "url": "https://github.com/Simon-FOS/made-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Simon-FOS/made-app.git"
+  },
+  "license": "MIT",
+  "author": "Simon FOS (ogbanjesi@gmail.com",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@nathius262/nexusjs": "^0.0.21"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10",
+    "sqlite3": "^5.1.7"
+  }
+}
