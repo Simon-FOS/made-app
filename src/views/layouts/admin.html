@@ -5,8 +5,7 @@
     <meta charset="utf-8">
     <meta name="description"
         content="A lightweight **Express.js framework** with **Sequelize**, **automatic module generation**, **authentication**, and a **CLI** for easy development.">
-    <meta name="keywords"
-        content="nexus, nexusjs, framework">
+    <meta name="keywords" content="nexus, nexusjs, framework">
     <meta name="author" content="nathius262">
     <meta property="og:title" content="NexusJs - Admin | {{pageTitle}}">
     <meta property="og:description"
@@ -46,33 +45,33 @@
 
     <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
-    
+
 
 </head>
 
 <body>
-    
+
 
     <!--============ROOT SECTION==============-->
     <section id="root" class=" position-relative overflow-x-hidden">
         <!--=========HEADER BEGIN===========-->
-        {{> header}}
+
         <!--=========HEADER END===========-->
 
         <!--=========MAIN BEGIN===========-->
-        
+
         {{{body}}}
 
         <!--=========MAIN END===========-->
 
         <!--=========FOOTER BEGIN===========-->
         {{> notification/success}}
-        {{> footer}}
+
         <!--=========FOOTER END===========-->
     </section>
     <!--============ROOT SECTION END==============-->
 
-   
+
     <script type="module" src="/assets/js/app.js"></script>
 
     <script>
@@ -95,7 +94,7 @@
                     window.location.href = redirectTo;
                 }
                 //add logic to prevent reload
-                else if (redirectTo === false){}
+                else if (redirectTo === false) { }
                 else {
                     // Reload the page if there's no redirect
                     window.location.reload();
